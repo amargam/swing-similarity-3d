@@ -1,0 +1,23 @@
+{
+  "out_dir": "runs/20251026_142119",
+  "fps": 30.000028610256777,
+  "coords": "pelvis-origin, torso-scaled, facing-aligned",
+  "skeleton_format": "mediapipe_pose",
+  "tracks": {
+    "has_hands": false,
+    "has_tool": false,
+    "has_ball": false
+  },
+  "quality_headlines": {
+    "avg_vis_rate": 0.937,
+    "dropped_frames": 0
+  },
+  "kinematics_keys": [
+    "angles",
+    "angular_vel",
+    "linear",
+    "sequence",
+    "events",
+    "meta"
+  ]
+}
